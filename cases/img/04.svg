@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="456" viewBox="0 0 1040 456" role="img" aria-labelledby="heading desc">
+<title id="heading">Сначала выберите общее окно оценки</title><desc id="desc">Запуск B имеет максимальный F1, но оценён на другом окне. На июньском окне у A и C одинаковый F1 и разная задержка.</desc>
+<g font-family="Arial, Helvetica, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1040" height="456" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="12" height="456" rx="0" fill="#00695F"/>
+<text x="44" y="40" font-size="18" font-weight="700" text-anchor="start" fill="#00695F">ТРЕКИНГ ЭКСПЕРИМЕНТОВ</text>
+<text x="1000" y="40" font-size="18" font-weight="700" text-anchor="end" fill="#435F76">MLOps   /   04</text>
+<text x="44" y="86" font-size="32" font-weight="700" text-anchor="start" fill="#102A43">Сначала выберите общее окно оценки</text>
+<line x1="44" y1="108" x2="1000" y2="108" stroke="#C2D2DE" stroke-width="2"/>
+<text x="78" y="150" font-size="20" font-weight="700" text-anchor="start" fill="#435F76">Запуск</text>
+<text x="230" y="150" font-size="20" font-weight="700" text-anchor="start" fill="#435F76">Окно</text>
+<text x="422" y="150" font-size="20" font-weight="700" text-anchor="start" fill="#435F76">F1</text>
+<text x="596" y="150" font-size="20" font-weight="700" text-anchor="start" fill="#435F76">Задержка</text>
+<text x="822" y="150" font-size="20" font-weight="700" text-anchor="start" fill="#435F76">Отбор</text>
+<rect x="44" y="164" width="956" height="60" rx="7" fill="#EFF4F8"/>
+<text x="78" y="202" font-size="23" font-weight="700" text-anchor="start" fill="#102A43">A</text>
+<text x="230" y="202" font-size="23" font-weight="400" text-anchor="start" fill="#102A43">Июнь</text>
+<text x="422" y="202" font-size="23" font-weight="700" text-anchor="start" fill="#102A43">0,91</text>
+<text x="596" y="202" font-size="23" font-weight="400" text-anchor="start" fill="#102A43">40 мс</text>
+<text x="822" y="202" font-size="23" font-weight="700" text-anchor="start" fill="#00695F">Допущен</text>
+<rect x="347" y="183" width="50" height="21" rx="4" fill="#FFFFFF"/>
+<rect x="347" y="183" width="45.5" height="21" rx="4" fill="#2057A0"/>
+<rect x="44" y="232" width="956" height="60" rx="7" fill="#FFE3D5"/>
+<text x="78" y="270" font-size="23" font-weight="700" text-anchor="start" fill="#B03916">B</text>
+<text x="230" y="270" font-size="23" font-weight="400" text-anchor="start" fill="#B03916">Май</text>
+<text x="422" y="270" font-size="23" font-weight="700" text-anchor="start" fill="#B03916">0,99</text>
+<text x="596" y="270" font-size="23" font-weight="400" text-anchor="start" fill="#B03916">15 мс</text>
+<text x="822" y="270" font-size="23" font-weight="700" text-anchor="start" fill="#B03916">Иное окно</text>
+<rect x="347" y="251" width="50" height="21" rx="4" fill="#FFFFFF"/>
+<rect x="347" y="251" width="49.5" height="21" rx="4" fill="#B03916"/>
+<rect x="44" y="300" width="956" height="60" rx="7" fill="#EFF4F8"/>
+<text x="78" y="338" font-size="23" font-weight="700" text-anchor="start" fill="#102A43">C</text>
+<text x="230" y="338" font-size="23" font-weight="400" text-anchor="start" fill="#102A43">Июнь</text>
+<text x="422" y="338" font-size="23" font-weight="700" text-anchor="start" fill="#102A43">0,91</text>
+<text x="596" y="338" font-size="23" font-weight="400" text-anchor="start" fill="#102A43">25 мс</text>
+<text x="822" y="338" font-size="23" font-weight="700" text-anchor="start" fill="#00695F">Допущен</text>
+<rect x="347" y="319" width="50" height="21" rx="4" fill="#FFFFFF"/>
+<rect x="347" y="319" width="45.5" height="21" rx="4" fill="#2057A0"/>
+<rect x="44" y="386" width="956" height="51" rx="7" fill="#102A43"/>
+<text x="522" y="419" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">При равном F1 сравните задержку на одинаковой нагрузке.</text>
+</g></svg>

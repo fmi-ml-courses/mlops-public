@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="456" viewBox="0 0 1040 456" role="img" aria-labelledby="heading desc">
+<title id="heading">Правка src/api.py меняет стоимость сборки</title><desc id="desc">Когда исходники копируют в конце, повторяется только трёхсекундный шаг. Если копировать их в начале, повторяются все 95 секунд.</desc>
+<g font-family="Arial, Helvetica, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1040" height="456" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="12" height="456" rx="0" fill="#00695F"/>
+<text x="44" y="40" font-size="18" font-weight="700" text-anchor="start" fill="#00695F">КЕШ DOCKER   /   ОДНА СТАДИЯ</text>
+<text x="1000" y="40" font-size="18" font-weight="700" text-anchor="end" fill="#435F76">MLOps   /   02</text>
+<text x="44" y="86" font-size="32" font-weight="700" text-anchor="start" fill="#102A43">Правка src/api.py меняет стоимость сборки</text>
+<line x1="44" y1="108" x2="1000" y2="108" stroke="#C2D2DE" stroke-width="2"/>
+<text x="44" y="148" font-size="20" font-weight="700" text-anchor="start" fill="#435F76">Зависимости копируют первыми</text>
+<rect x="44" y="162" width="228" height="58" rx="7" fill="#D5F2E9"/>
+<text x="158.0" y="198.35" font-size="21" font-weight="700" text-anchor="middle" fill="#00695F">COPY deps · 2 с</text>
+<line x1="279" y1="191" x2="301" y2="191" stroke="#435F76" stroke-width="3"/>
+<line x1="291" y1="184" x2="301" y2="191" stroke="#435F76" stroke-width="3"/>
+<line x1="291" y1="198" x2="301" y2="191" stroke="#435F76" stroke-width="3"/>
+<rect x="309" y="162" width="228" height="58" rx="7" fill="#D5F2E9"/>
+<text x="423.0" y="198.35" font-size="21" font-weight="700" text-anchor="middle" fill="#00695F">RUN pip · 90 с</text>
+<line x1="544" y1="191" x2="566" y2="191" stroke="#435F76" stroke-width="3"/>
+<line x1="556" y1="184" x2="566" y2="191" stroke="#435F76" stroke-width="3"/>
+<line x1="556" y1="198" x2="566" y2="191" stroke="#435F76" stroke-width="3"/>
+<rect x="574" y="162" width="228" height="58" rx="7" fill="#FFE3D5"/>
+<text x="688.0" y="198.35" font-size="21" font-weight="700" text-anchor="middle" fill="#B03916">COPY src · 3 с</text>
+<text x="927" y="199" font-size="31" font-weight="700" text-anchor="middle" fill="#00695F">3 с</text>
+<text x="44" y="264" font-size="20" font-weight="700" text-anchor="start" fill="#435F76">Исходники копируют первыми</text>
+<rect x="44" y="278" width="228" height="58" rx="7" fill="#FFE3D5"/>
+<text x="158.0" y="314.35" font-size="21" font-weight="700" text-anchor="middle" fill="#B03916">COPY src · 3 с</text>
+<line x1="279" y1="307" x2="301" y2="307" stroke="#435F76" stroke-width="3"/>
+<line x1="291" y1="300" x2="301" y2="307" stroke="#435F76" stroke-width="3"/>
+<line x1="291" y1="314" x2="301" y2="307" stroke="#435F76" stroke-width="3"/>
+<rect x="309" y="278" width="228" height="58" rx="7" fill="#FFE3D5"/>
+<text x="423.0" y="314.35" font-size="21" font-weight="700" text-anchor="middle" fill="#B03916">COPY deps · 2 с</text>
+<line x1="544" y1="307" x2="566" y2="307" stroke="#435F76" stroke-width="3"/>
+<line x1="556" y1="300" x2="566" y2="307" stroke="#435F76" stroke-width="3"/>
+<line x1="556" y1="314" x2="566" y2="307" stroke="#435F76" stroke-width="3"/>
+<rect x="574" y="278" width="228" height="58" rx="7" fill="#FFE3D5"/>
+<text x="688.0" y="314.35" font-size="21" font-weight="700" text-anchor="middle" fill="#B03916">RUN pip · 90 с</text>
+<text x="927" y="315" font-size="31" font-weight="700" text-anchor="middle" fill="#B03916">95 с</text>
+<rect x="775" y="118" width="92" height="32" rx="7" fill="#D5F2E9"/>
+<text x="821.0" y="140.3" font-size="18" font-weight="700" text-anchor="middle" fill="#00695F">Кеш</text>
+<rect x="877" y="118" width="123" height="32" rx="7" fill="#FFE3D5"/>
+<text x="938.5" y="140.3" font-size="18" font-weight="700" text-anchor="middle" fill="#B03916">Повтор</text>
+<rect x="44" y="386" width="956" height="51" rx="7" fill="#102A43"/>
+<text x="522" y="419" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">Время повторной сборки складывается из стоимости зависимых шагов.</text>
+</g></svg>

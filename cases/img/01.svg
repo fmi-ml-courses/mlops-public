@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="456" viewBox="0 0 1040 456" role="img" aria-labelledby="heading desc">
+<title id="heading">Почему одинакового seed недостаточно</title><desc id="desc">При постоянном seed смена порядка строк меняет состав проверки. Идентификаторы объектов позволяют воспроизвести разбиение.</desc>
+<g font-family="Arial, Helvetica, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1040" height="456" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="12" height="456" rx="0" fill="#00695F"/>
+<text x="44" y="40" font-size="18" font-weight="700" text-anchor="start" fill="#00695F">РАЗБИЕНИЕ ВЫБОРКИ</text>
+<text x="1000" y="40" font-size="18" font-weight="700" text-anchor="end" fill="#435F76">MLOps   /   01</text>
+<text x="44" y="86" font-size="32" font-weight="700" text-anchor="start" fill="#102A43">Почему одинакового seed недостаточно</text>
+<line x1="44" y1="108" x2="1000" y2="108" stroke="#C2D2DE" stroke-width="2"/>
+<text x="44" y="151" font-size="20" font-weight="400" text-anchor="start" fill="#435F76">Позиции строк</text>
+<text x="291" y="151" font-size="19" font-weight="700" text-anchor="middle" fill="#435F76">1</text>
+<text x="379" y="151" font-size="19" font-weight="700" text-anchor="middle" fill="#435F76">2</text>
+<text x="467" y="151" font-size="19" font-weight="700" text-anchor="middle" fill="#435F76">3</text>
+<text x="555" y="151" font-size="19" font-weight="700" text-anchor="middle" fill="#435F76">4</text>
+<text x="643" y="151" font-size="19" font-weight="700" text-anchor="middle" fill="#435F76">5</text>
+<text x="731" y="151" font-size="19" font-weight="700" text-anchor="middle" fill="#435F76">6</text>
+<text x="883" y="151" font-size="20" font-weight="700" text-anchor="middle" fill="#435F76">В проверке</text>
+<text x="44" y="207" font-size="23" font-weight="700" text-anchor="start" fill="#102A43">До сортировки</text>
+<rect x="253" y="172" width="76" height="53" rx="7" fill="#EFF4F8"/>
+<text x="291.0" y="206.55" font-size="23" font-weight="700" text-anchor="middle" fill="#435F76">A</text>
+<rect x="341" y="172" width="76" height="53" rx="7" fill="#D5F2E9"/>
+<text x="379.0" y="206.55" font-size="23" font-weight="700" text-anchor="middle" fill="#00695F">B</text>
+<rect x="429" y="172" width="76" height="53" rx="7" fill="#EFF4F8"/>
+<text x="467.0" y="206.55" font-size="23" font-weight="700" text-anchor="middle" fill="#435F76">C</text>
+<rect x="517" y="172" width="76" height="53" rx="7" fill="#EFF4F8"/>
+<text x="555.0" y="206.55" font-size="23" font-weight="700" text-anchor="middle" fill="#435F76">D</text>
+<rect x="605" y="172" width="76" height="53" rx="7" fill="#D5F2E9"/>
+<text x="643.0" y="206.55" font-size="23" font-weight="700" text-anchor="middle" fill="#00695F">E</text>
+<rect x="693" y="172" width="76" height="53" rx="7" fill="#EFF4F8"/>
+<text x="731.0" y="206.55" font-size="23" font-weight="700" text-anchor="middle" fill="#435F76">F</text>
+<line x1="788" y1="198" x2="821" y2="198" stroke="#435F76" stroke-width="3"/>
+<line x1="811" y1="191" x2="821" y2="198" stroke="#435F76" stroke-width="3"/>
+<line x1="811" y1="205" x2="821" y2="198" stroke="#435F76" stroke-width="3"/>
+<rect x="842" y="172" width="117" height="53" rx="7" fill="#00695F"/>
+<text x="900.5" y="206.9" font-size="24" font-weight="700" text-anchor="middle" fill="#FFFFFF">B + E</text>
+<text x="44" y="295" font-size="23" font-weight="700" text-anchor="start" fill="#102A43">После</text>
+<rect x="253" y="260" width="76" height="53" rx="7" fill="#EFF4F8"/>
+<text x="291.0" y="294.55" font-size="23" font-weight="700" text-anchor="middle" fill="#435F76">E</text>
+<rect x="341" y="260" width="76" height="53" rx="7" fill="#D5F2E9"/>
+<text x="379.0" y="294.55" font-size="23" font-weight="700" text-anchor="middle" fill="#00695F">C</text>
+<rect x="429" y="260" width="76" height="53" rx="7" fill="#EFF4F8"/>
+<text x="467.0" y="294.55" font-size="23" font-weight="700" text-anchor="middle" fill="#435F76">A</text>
+<rect x="517" y="260" width="76" height="53" rx="7" fill="#EFF4F8"/>
+<text x="555.0" y="294.55" font-size="23" font-weight="700" text-anchor="middle" fill="#435F76">F</text>
+<rect x="605" y="260" width="76" height="53" rx="7" fill="#D5F2E9"/>
+<text x="643.0" y="294.55" font-size="23" font-weight="700" text-anchor="middle" fill="#00695F">B</text>
+<rect x="693" y="260" width="76" height="53" rx="7" fill="#EFF4F8"/>
+<text x="731.0" y="294.55" font-size="23" font-weight="700" text-anchor="middle" fill="#435F76">D</text>
+<line x1="788" y1="286" x2="821" y2="286" stroke="#435F76" stroke-width="3"/>
+<line x1="811" y1="279" x2="821" y2="286" stroke="#435F76" stroke-width="3"/>
+<line x1="811" y1="293" x2="821" y2="286" stroke="#435F76" stroke-width="3"/>
+<rect x="842" y="260" width="117" height="53" rx="7" fill="#00695F"/>
+<text x="900.5" y="294.9" font-size="24" font-weight="700" text-anchor="middle" fill="#FFFFFF">C + B</text>
+<text x="44" y="357" font-size="21" font-weight="400" text-anchor="start" fill="#435F76">В обоих запусках выбраны позиции 2 и 5. Буква обозначает одного клиента.</text>
+<rect x="44" y="386" width="956" height="51" rx="7" fill="#102A43"/>
+<text x="522" y="419" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">Для повтора сохраните идентификаторы клиентов в каждой части выборки.</text>
+</g></svg>

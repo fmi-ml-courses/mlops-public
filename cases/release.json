@@ -1,0 +1,20 @@
+{
+  "eval_id": "june",
+  "baseline": {"all": 0.900, "new": 0.81, "returning": 0.91},
+  "candidates": [
+    {"id": "r17", "eval_id": "may", "metrics": {"all": 0.962, "new": 0.90, "returning": 0.97}},
+    {"id": "r18", "eval_id": "june", "metrics": {"all": 0.923, "new": 0.75, "returning": 0.94}},
+    {"id": "r19", "eval_id": "june", "metrics": {"all": 0.916, "new": 0.79, "returning": 0.93}}
+  ],
+  "canary_batches": [
+    [["v1", 200, 30, 180], ["v2", 200, 40, 19], ["v2", 503, 480, 1]],
+    [["v1", 200, 30, 180], ["v2", 200, 45, 18], ["v2", 200, 230, 1], ["v2", 500, 300, 1]]
+  ],
+  "delay": {
+    "predictions": {"a": 1, "b": 0, "c": 1, "d": 1, "e": 0, "f": 1, "g": 0, "h": 0, "i": 1, "j": 1},
+    "labels_1h": {"a": 1, "c": 1, "b": 0, "f": 1, "d": 1, "yesterday": 0},
+    "labels_24h": {"a": 1, "c": 1, "b": 0, "f": 1, "d": 1, "g": 0, "h": 1, "i": 1, "yesterday": 0},
+    "drift": false
+  },
+  "fallback": {"need": 21, "capacity": 10, "gpu_per_copy": 4, "budget": 160}
+}

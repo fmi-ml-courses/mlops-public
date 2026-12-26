@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="456" viewBox="0 0 1040 456" role="img" aria-labelledby="heading desc">
+<title id="heading">Почему задача остаётся в очереди</title><desc id="desc">На узле A две GPU и 8 ГиБ RAM, на B нет GPU и 64 ГиБ RAM. На одном узле совместить два требования невозможно.</desc>
+<g font-family="Arial, Helvetica, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1040" height="456" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="12" height="456" rx="0" fill="#00695F"/>
+<text x="44" y="40" font-size="18" font-weight="700" text-anchor="start" fill="#00695F">SLURM   /   РАЗМЕЩЕНИЕ НА ОДНОМ УЗЛЕ</text>
+<text x="1000" y="40" font-size="18" font-weight="700" text-anchor="end" fill="#435F76">MLOps   /   09</text>
+<text x="44" y="86" font-size="32" font-weight="700" text-anchor="start" fill="#102A43">Почему задача остаётся в очереди</text>
+<line x1="44" y1="108" x2="1000" y2="108" stroke="#C2D2DE" stroke-width="2"/>
+<text x="520" y="151" font-size="24" font-weight="700" text-anchor="middle" fill="#102A43">Нужно одновременно 2 GPU и 16 ГиБ RAM</text>
+<rect x="44" y="175" width="470" height="185" rx="7" fill="#EFF4F8"/>
+<text x="68" y="210" font-size="22" font-weight="700" text-anchor="start" fill="#102A43">Узел A</text>
+<text x="68" y="257" font-size="20" font-weight="400" text-anchor="start" fill="#435F76">GPU</text>
+<rect x="160" y="226" width="79" height="43" rx="7" fill="#00695F"/>
+<text x="199.5" y="254.15" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">GPU</text>
+<rect x="247" y="226" width="79" height="43" rx="7" fill="#00695F"/>
+<text x="286.5" y="254.15" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">GPU</text>
+<text x="486" y="255" font-size="20" font-weight="700" text-anchor="end" fill="#00695F">2 из 2</text>
+<text x="68" y="316" font-size="20" font-weight="400" text-anchor="start" fill="#435F76">RAM</text>
+<rect x="160" y="291" width="20" height="29" rx="3" fill="#B03916"/>
+<rect x="184" y="291" width="20" height="29" rx="3" fill="#C2D2DE"/>
+<rect x="208" y="291" width="20" height="29" rx="3" fill="#C2D2DE"/>
+<rect x="232" y="291" width="20" height="29" rx="3" fill="#C2D2DE"/>
+<rect x="256" y="291" width="20" height="29" rx="3" fill="#C2D2DE"/>
+<rect x="280" y="291" width="20" height="29" rx="3" fill="#C2D2DE"/>
+<rect x="304" y="291" width="20" height="29" rx="3" fill="#C2D2DE"/>
+<rect x="328" y="291" width="20" height="29" rx="3" fill="#C2D2DE"/>
+<text x="486" y="315" font-size="20" font-weight="700" text-anchor="end" fill="#B03916">8 ГиБ</text>
+<rect x="530" y="175" width="470" height="185" rx="7" fill="#EFF4F8"/>
+<text x="554" y="210" font-size="22" font-weight="700" text-anchor="start" fill="#102A43">Узел B</text>
+<text x="554" y="257" font-size="20" font-weight="400" text-anchor="start" fill="#435F76">GPU</text>
+<rect x="646" y="226" width="79" height="43" rx="7" fill="#C2D2DE"/>
+<text x="685.5" y="254.15" font-size="19" font-weight="700" text-anchor="middle" fill="#435F76">—</text>
+<rect x="733" y="226" width="79" height="43" rx="7" fill="#C2D2DE"/>
+<text x="772.5" y="254.15" font-size="19" font-weight="700" text-anchor="middle" fill="#435F76">—</text>
+<text x="972" y="255" font-size="20" font-weight="700" text-anchor="end" fill="#B03916">0 из 2</text>
+<text x="554" y="316" font-size="20" font-weight="400" text-anchor="start" fill="#435F76">RAM</text>
+<rect x="646" y="291" width="20" height="29" rx="3" fill="#00695F"/>
+<rect x="670" y="291" width="20" height="29" rx="3" fill="#00695F"/>
+<rect x="694" y="291" width="20" height="29" rx="3" fill="#00695F"/>
+<rect x="718" y="291" width="20" height="29" rx="3" fill="#00695F"/>
+<rect x="742" y="291" width="20" height="29" rx="3" fill="#00695F"/>
+<rect x="766" y="291" width="20" height="29" rx="3" fill="#00695F"/>
+<rect x="790" y="291" width="20" height="29" rx="3" fill="#00695F"/>
+<rect x="814" y="291" width="20" height="29" rx="3" fill="#00695F"/>
+<text x="972" y="315" font-size="20" font-weight="700" text-anchor="end" fill="#00695F">64 ГиБ</text>
+<rect x="44" y="386" width="956" height="51" rx="7" fill="#102A43"/>
+<text x="522" y="419" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">Суммы по кластеру скрывают нехватку ресурсов на каждом из узлов.</text>
+</g></svg>

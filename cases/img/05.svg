@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="456" viewBox="0 0 1040 456" role="img" aria-labelledby="heading desc">
+<title id="heading">За общей метрикой может скрываться регрессия</title><desc id="desc">Разности F1 по группам. Общая метрика выросла на 0,02, у новых клиентов потеря 0,06 пересекает допустимую границу.</desc>
+<g font-family="Arial, Helvetica, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1040" height="456" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="12" height="456" rx="0" fill="#00695F"/>
+<text x="44" y="40" font-size="18" font-weight="700" text-anchor="start" fill="#00695F">ДОПУСК К ВЫПУСКУ   /   ИЗМЕНЕНИЕ F1</text>
+<text x="1000" y="40" font-size="18" font-weight="700" text-anchor="end" fill="#435F76">MLOps   /   05</text>
+<text x="44" y="86" font-size="32" font-weight="700" text-anchor="start" fill="#102A43">За общей метрикой может скрываться регрессия</text>
+<line x1="44" y1="108" x2="1000" y2="108" stroke="#C2D2DE" stroke-width="2"/>
+<line x1="338.0" y1="162" x2="338.0" y2="345" stroke="#C2D2DE" stroke-width="2"/>
+<text x="338.0" y="368" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">−0,06</text>
+<line x1="452.0" y1="162" x2="452.0" y2="345" stroke="#C2D2DE" stroke-width="2"/>
+<text x="452.0" y="368" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">−0,04</text>
+<line x1="566.0" y1="162" x2="566.0" y2="345" stroke="#B03916" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="566.0" y="368" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">−0,02</text>
+<line x1="680" y1="162" x2="680" y2="345" stroke="#102A43" stroke-width="2"/>
+<text x="680" y="368" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">0</text>
+<line x1="794.0" y1="162" x2="794.0" y2="345" stroke="#C2D2DE" stroke-width="2"/>
+<text x="794.0" y="368" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">+0,02</text>
+<line x1="908.0" y1="162" x2="908.0" y2="345" stroke="#C2D2DE" stroke-width="2"/>
+<text x="908.0" y="368" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">+0,04</text>
+<text x="566.0" y="141" font-size="19" font-weight="700" text-anchor="middle" fill="#B03916">Предел потери в сегменте</text>
+<text x="44" y="200" font-size="22" font-weight="700" text-anchor="start" fill="#102A43">Все клиенты</text>
+<rect x="680" y="177" width="114.0" height="32" rx="3" fill="#00695F"/>
+<text x="806.0" y="200" font-size="21" font-weight="700" text-anchor="start" fill="#00695F">+0,02</text>
+<text x="44" y="261" font-size="22" font-weight="700" text-anchor="start" fill="#102A43">Новые</text>
+<rect x="338.0" y="238" width="342.0" height="32" rx="3" fill="#B03916"/>
+<text x="326.0" y="261" font-size="21" font-weight="700" text-anchor="end" fill="#B03916">−0,06</text>
+<text x="44" y="322" font-size="22" font-weight="700" text-anchor="start" fill="#102A43">Вернувшиеся</text>
+<rect x="680" y="299" width="171.0" height="32" rx="3" fill="#00695F"/>
+<text x="863.0" y="322" font-size="21" font-weight="700" text-anchor="start" fill="#00695F">+0,03</text>
+<rect x="44" y="386" width="956" height="51" rx="7" fill="#102A43"/>
+<text x="522" y="419" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">Задайте допустимую потерю по каждому важному сегменту до оценки кандидата.</text>
+</g></svg>

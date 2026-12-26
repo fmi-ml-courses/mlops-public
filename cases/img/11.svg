@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="456" viewBox="0 0 1040 456" role="img" aria-labelledby="heading desc">
+<title id="heading">Как считать время при перекрытии запросов</title><desc id="desc">Запросы A, B и C начались в 0, 100 и 400 мс. Последний завершился в 800 мс. Только B ждал первый токен больше 300 мс.</desc>
+<g font-family="Arial, Helvetica, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1040" height="456" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="12" height="456" rx="0" fill="#00695F"/>
+<text x="44" y="40" font-size="18" font-weight="700" text-anchor="start" fill="#00695F">LLM SERVING   /   ОБЩИЕ ЧАСЫ КЛИЕНТА</text>
+<text x="1000" y="40" font-size="18" font-weight="700" text-anchor="end" fill="#435F76">MLOps   /   11</text>
+<text x="44" y="86" font-size="32" font-weight="700" text-anchor="start" fill="#102A43">Как считать время при перекрытии запросов</text>
+<line x1="44" y1="108" x2="1000" y2="108" stroke="#C2D2DE" stroke-width="2"/>
+<rect x="148" y="130" width="25" height="18" rx="3" fill="#2057A0"/>
+<text x="184" y="147" font-size="19" font-weight="400" text-anchor="start" fill="#435F76">До первого токена</text>
+<rect x="460" y="130" width="25" height="18" rx="3" fill="#00695F"/>
+<text x="496" y="147" font-size="19" font-weight="400" text-anchor="start" fill="#435F76">Генерация</text>
+<rect x="713" y="130" width="25" height="18" rx="3" fill="#B03916"/>
+<text x="749" y="147" font-size="19" font-weight="400" text-anchor="start" fill="#435F76">Превышен TTFT</text>
+<line x1="148" y1="171" x2="148" y2="335" stroke="#C2D2DE" stroke-width="2"/>
+<text x="148" y="365" font-size="19" font-weight="400" text-anchor="middle" fill="#435F76">0</text>
+<line x1="248" y1="171" x2="248" y2="335" stroke="#C2D2DE" stroke-width="2"/>
+<text x="248" y="365" font-size="19" font-weight="400" text-anchor="middle" fill="#435F76">100</text>
+<line x1="348" y1="171" x2="348" y2="335" stroke="#C2D2DE" stroke-width="2"/>
+<text x="348" y="365" font-size="19" font-weight="400" text-anchor="middle" fill="#435F76">200</text>
+<line x1="448" y1="171" x2="448" y2="335" stroke="#C2D2DE" stroke-width="2"/>
+<text x="448" y="365" font-size="19" font-weight="400" text-anchor="middle" fill="#435F76">300</text>
+<line x1="548" y1="171" x2="548" y2="335" stroke="#C2D2DE" stroke-width="2"/>
+<text x="548" y="365" font-size="19" font-weight="400" text-anchor="middle" fill="#435F76">400</text>
+<line x1="648" y1="171" x2="648" y2="335" stroke="#C2D2DE" stroke-width="2"/>
+<text x="648" y="365" font-size="19" font-weight="400" text-anchor="middle" fill="#435F76">500</text>
+<line x1="748" y1="171" x2="748" y2="335" stroke="#C2D2DE" stroke-width="2"/>
+<text x="748" y="365" font-size="19" font-weight="400" text-anchor="middle" fill="#435F76">600</text>
+<line x1="848" y1="171" x2="848" y2="335" stroke="#C2D2DE" stroke-width="2"/>
+<text x="848" y="365" font-size="19" font-weight="400" text-anchor="middle" fill="#435F76">700</text>
+<line x1="948" y1="171" x2="948" y2="335" stroke="#C2D2DE" stroke-width="2"/>
+<text x="948" y="365" font-size="19" font-weight="400" text-anchor="middle" fill="#435F76">800</text>
+<text x="60" y="365" font-size="20" font-weight="400" text-anchor="start" fill="#435F76">мс</text>
+<text x="57" y="208" font-size="23" font-weight="700" text-anchor="start" fill="#102A43">A</text>
+<rect x="148" y="181" width="200" height="39" rx="3" fill="#2057A0"/>
+<rect x="348" y="181" width="200" height="39" rx="3" fill="#00695F"/>
+<text x="248.0" y="207" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">200 мс</text>
+<text x="448.0" y="207" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">200 мс</text>
+<text x="57" y="264" font-size="23" font-weight="700" text-anchor="start" fill="#102A43">B</text>
+<rect x="248" y="237" width="350" height="39" rx="3" fill="#B03916"/>
+<rect x="598" y="237" width="100" height="39" rx="3" fill="#00695F"/>
+<text x="423.0" y="263" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">350 мс</text>
+<text x="648.0" y="263" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">100 мс</text>
+<text x="57" y="320" font-size="23" font-weight="700" text-anchor="start" fill="#102A43">C</text>
+<rect x="548" y="293" width="200" height="39" rx="3" fill="#2057A0"/>
+<rect x="748" y="293" width="200" height="39" rx="3" fill="#00695F"/>
+<text x="648.0" y="319" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">200 мс</text>
+<text x="848.0" y="319" font-size="19" font-weight="700" text-anchor="middle" fill="#FFFFFF">200 мс</text>
+<rect x="44" y="386" width="956" height="51" rx="7" fill="#102A43"/>
+<text x="522" y="419" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">Окно наблюдения отсчитывается от первой отправки до последнего ответа.</text>
+</g></svg>

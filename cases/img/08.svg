@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="456" viewBox="0 0 1040 456" role="img" aria-labelledby="heading desc">
+<title id="heading">Покрытие разметкой и качество прогноза</title><desc id="desc">Из десяти предсказаний восемь сопоставлены с метками, семь верны. Покрытие 80 процентов отличается от точности 87,5 процента.</desc>
+<g font-family="Arial, Helvetica, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1040" height="456" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="12" height="456" rx="0" fill="#00695F"/>
+<text x="44" y="40" font-size="18" font-weight="700" text-anchor="start" fill="#00695F">МОНИТОРИНГ   /   ОТЛОЖЕННЫЕ МЕТКИ</text>
+<text x="1000" y="40" font-size="18" font-weight="700" text-anchor="end" fill="#435F76">MLOps   /   08</text>
+<text x="44" y="86" font-size="32" font-weight="700" text-anchor="start" fill="#102A43">Покрытие разметкой и качество прогноза</text>
+<line x1="44" y1="108" x2="1000" y2="108" stroke="#C2D2DE" stroke-width="2"/>
+<text x="89" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">№ 1</text>
+<rect x="46" y="166" width="86" height="62" rx="7" fill="#D5F2E9"/>
+<text x="89.0" y="207.5" font-size="30" font-weight="700" text-anchor="middle" fill="#00695F">✓</text>
+<text x="185" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">№ 2</text>
+<rect x="142" y="166" width="86" height="62" rx="7" fill="#D5F2E9"/>
+<text x="185.0" y="207.5" font-size="30" font-weight="700" text-anchor="middle" fill="#00695F">✓</text>
+<text x="281" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">№ 3</text>
+<rect x="238" y="166" width="86" height="62" rx="7" fill="#D5F2E9"/>
+<text x="281.0" y="207.5" font-size="30" font-weight="700" text-anchor="middle" fill="#00695F">✓</text>
+<text x="377" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">№ 4</text>
+<rect x="334" y="166" width="86" height="62" rx="7" fill="#FFE3D5"/>
+<text x="377.0" y="207.5" font-size="30" font-weight="700" text-anchor="middle" fill="#B03916">×</text>
+<text x="473" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">№ 5</text>
+<rect x="430" y="166" width="86" height="62" rx="7" fill="#D5F2E9"/>
+<text x="473.0" y="207.5" font-size="30" font-weight="700" text-anchor="middle" fill="#00695F">✓</text>
+<text x="569" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">№ 6</text>
+<rect x="526" y="166" width="86" height="62" rx="7" fill="#D5F2E9"/>
+<text x="569.0" y="207.5" font-size="30" font-weight="700" text-anchor="middle" fill="#00695F">✓</text>
+<text x="665" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">№ 7</text>
+<rect x="622" y="166" width="86" height="62" rx="7" fill="#D5F2E9"/>
+<text x="665.0" y="207.5" font-size="30" font-weight="700" text-anchor="middle" fill="#00695F">✓</text>
+<text x="761" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">№ 8</text>
+<rect x="718" y="166" width="86" height="62" rx="7" fill="#D5F2E9"/>
+<text x="761.0" y="207.5" font-size="30" font-weight="700" text-anchor="middle" fill="#00695F">✓</text>
+<text x="857" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">№ 9</text>
+<rect x="814" y="166" width="86" height="62" rx="7" fill="#EFF4F8"/>
+<text x="857.0" y="207.5" font-size="30" font-weight="700" text-anchor="middle" fill="#435F76">?</text>
+<text x="953" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">№ 10</text>
+<rect x="910" y="166" width="86" height="62" rx="7" fill="#EFF4F8"/>
+<text x="953.0" y="207.5" font-size="30" font-weight="700" text-anchor="middle" fill="#435F76">?</text>
+<line x1="47" y1="245" x2="803" y2="245" stroke="#00695F" stroke-width="3"/>
+<line x1="47" y1="237" x2="47" y2="246" stroke="#00695F" stroke-width="3"/>
+<line x1="803" y1="237" x2="803" y2="246" stroke="#00695F" stroke-width="3"/>
+<text x="425" y="274" font-size="21" font-weight="700" text-anchor="middle" fill="#00695F">8 меток из 10 прогнозов</text>
+<text x="905" y="274" font-size="19" font-weight="700" text-anchor="middle" fill="#435F76">Ещё ждём</text>
+<rect x="45" y="305" width="455" height="56" rx="7" fill="#E1EDFF"/>
+<text x="272.5" y="341.05" font-size="23" font-weight="700" text-anchor="middle" fill="#2057A0">Покрытие    8 / 10 = 80%</text>
+<rect x="519" y="305" width="481" height="56" rx="7" fill="#D5F2E9"/>
+<text x="759.5" y="341.05" font-size="23" font-weight="700" text-anchor="middle" fill="#00695F">Accuracy    7 / 8 = 87,5%</text>
+<rect x="44" y="386" width="956" height="51" rx="7" fill="#102A43"/>
+<text x="522" y="419" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">Пока нет метки, исход прогноза неизвестен.</text>
+</g></svg>

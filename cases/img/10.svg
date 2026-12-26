@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="456" viewBox="0 0 1040 456" role="img" aria-labelledby="heading desc">
+<title id="heading">Сколько места оставить для ответа</title><desc id="desc">Два запроса делят 256 МиБ. Для каждого память должна вместить и промпт, и зарезервированные 512 токенов ответа.</desc>
+<g font-family="Arial, Helvetica, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1040" height="456" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="12" height="456" rx="0" fill="#00695F"/>
+<text x="44" y="40" font-size="18" font-weight="700" text-anchor="start" fill="#00695F">ПАМЯТЬ KV-КЕША   /   FP16</text>
+<text x="1000" y="40" font-size="18" font-weight="700" text-anchor="end" fill="#435F76">MLOps   /   10</text>
+<text x="44" y="86" font-size="32" font-weight="700" text-anchor="start" fill="#102A43">Сколько места оставить для ответа</text>
+<line x1="44" y1="108" x2="1000" y2="108" stroke="#C2D2DE" stroke-width="2"/>
+<rect x="44" y="129" width="956" height="51" rx="7" fill="#102A43"/>
+<text x="522.0" y="162.2" font-size="22" font-weight="700" text-anchor="middle" fill="#FFFFFF">После загрузки модели осталось 256 МиБ</text>
+<line x1="279" y1="184" x2="279" y2="211" stroke="#435F76" stroke-width="3"/>
+<line x1="272" y1="201" x2="279" y2="211" stroke="#435F76" stroke-width="3"/>
+<line x1="286" y1="201" x2="279" y2="211" stroke="#435F76" stroke-width="3"/>
+<text x="279" y="239" font-size="22" font-weight="700" text-anchor="middle" fill="#102A43">Запрос A   ·   128 МиБ</text>
+<rect x="44" y="258" width="409" height="49" rx="4" fill="#E1EDFF"/>
+<rect x="455" y="258" width="59" height="49" rx="4" fill="#00695F"/>
+<text x="249" y="291" font-size="22" font-weight="700" text-anchor="middle" fill="#2057A0">Промпт</text>
+<line x1="484" y1="310" x2="484" y2="336" stroke="#00695F" stroke-width="2"/>
+<line x1="484" y1="336" x2="419" y2="336" stroke="#00695F" stroke-width="2"/>
+<text x="408" y="343" font-size="20" font-weight="700" text-anchor="end" fill="#00695F">Резерв ответа   ·   512 токенов</text>
+<line x1="765" y1="184" x2="765" y2="211" stroke="#435F76" stroke-width="3"/>
+<line x1="758" y1="201" x2="765" y2="211" stroke="#435F76" stroke-width="3"/>
+<line x1="772" y1="201" x2="765" y2="211" stroke="#435F76" stroke-width="3"/>
+<text x="765" y="239" font-size="22" font-weight="700" text-anchor="middle" fill="#102A43">Запрос B   ·   128 МиБ</text>
+<rect x="530" y="258" width="409" height="49" rx="4" fill="#E1EDFF"/>
+<rect x="941" y="258" width="59" height="49" rx="4" fill="#00695F"/>
+<text x="735" y="291" font-size="22" font-weight="700" text-anchor="middle" fill="#2057A0">Промпт</text>
+<line x1="970" y1="310" x2="970" y2="336" stroke="#00695F" stroke-width="2"/>
+<line x1="970" y1="336" x2="905" y2="336" stroke="#00695F" stroke-width="2"/>
+<text x="894" y="343" font-size="20" font-weight="700" text-anchor="end" fill="#00695F">Резерв ответа   ·   512 токенов</text>
+<rect x="44" y="386" width="956" height="51" rx="7" fill="#102A43"/>
+<text x="522" y="419" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">Один токен занимает 2 × 16 × 8 × 64 × 2 = 32 768 байт в каждой последовательности.</text>
+</g></svg>

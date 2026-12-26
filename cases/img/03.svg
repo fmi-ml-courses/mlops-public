@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="456" viewBox="0 0 1040 456" role="img" aria-labelledby="heading desc">
+<title id="heading">Как восстановить снимок данных</title><desc id="desc">Git хранит указатель. DVC checkout использует локальный кеш, а при отсутствии объекта dvc pull получает его из удалённого хранилища.</desc>
+<g font-family="Arial, Helvetica, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1040" height="456" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="12" height="456" rx="0" fill="#00695F"/>
+<text x="44" y="40" font-size="18" font-weight="700" text-anchor="start" fill="#00695F">ПРОИСХОЖДЕНИЕ ДАННЫХ   /   DVC</text>
+<text x="1000" y="40" font-size="18" font-weight="700" text-anchor="end" fill="#435F76">MLOps   /   03</text>
+<text x="44" y="86" font-size="32" font-weight="700" text-anchor="start" fill="#102A43">Как восстановить снимок данных</text>
+<line x1="44" y1="108" x2="1000" y2="108" stroke="#C2D2DE" stroke-width="2"/>
+<rect x="44" y="145" width="280" height="86" rx="7" fill="#E1EDFF"/>
+<text x="184" y="181" font-size="23" font-weight="700" text-anchor="middle" fill="#2057A0">Git</text>
+<text x="184" y="212" font-size="19" font-weight="400" text-anchor="middle" fill="#2057A0">Файл .dvc и хеш</text>
+<rect x="380" y="145" width="280" height="86" rx="7" fill="#D5F2E9"/>
+<text x="520" y="181" font-size="23" font-weight="700" text-anchor="middle" fill="#00695F">Локальный кеш</text>
+<text x="520" y="212" font-size="19" font-weight="400" text-anchor="middle" fill="#00695F">Объект по хешу</text>
+<rect x="720" y="145" width="280" height="86" rx="7" fill="#EFF4F8"/>
+<text x="860" y="181" font-size="23" font-weight="700" text-anchor="middle" fill="#102A43">Рабочая копия</text>
+<text x="860" y="212" font-size="19" font-weight="400" text-anchor="middle" fill="#102A43">Файл train.csv</text>
+<line x1="327" y1="188" x2="375" y2="188" stroke="#435F76" stroke-width="3"/>
+<line x1="365" y1="181" x2="375" y2="188" stroke="#435F76" stroke-width="3"/>
+<line x1="365" y1="195" x2="375" y2="188" stroke="#435F76" stroke-width="3"/>
+<line x1="666" y1="188" x2="714" y2="188" stroke="#435F76" stroke-width="3"/>
+<line x1="704" y1="181" x2="714" y2="188" stroke="#435F76" stroke-width="3"/>
+<line x1="704" y1="195" x2="714" y2="188" stroke="#435F76" stroke-width="3"/>
+<text x="690" y="135" font-size="18" font-weight="700" text-anchor="middle" fill="#435F76">checkout</text>
+<rect x="380" y="303" width="280" height="56" rx="7" fill="#E1EDFF"/>
+<text x="520.0" y="338.0" font-size="20" font-weight="700" text-anchor="middle" fill="#2057A0">Удалённое хранилище</text>
+<line x1="520" y1="297" x2="520" y2="237" stroke="#00695F" stroke-width="3"/>
+<line x1="513" y1="247" x2="520" y2="237" stroke="#00695F" stroke-width="3"/>
+<line x1="527" y1="247" x2="520" y2="237" stroke="#00695F" stroke-width="3"/>
+<text x="544" y="275" font-size="20" font-weight="700" text-anchor="start" fill="#00695F">pull при отсутствии объекта в кеше</text>
+<text x="44" y="281" font-size="20" font-weight="400" text-anchor="start" fill="#435F76">В коммите есть ссылка.</text>
+<text x="44" y="311" font-size="20" font-weight="400" text-anchor="start" fill="#435F76">Кто сохранил сами байты?</text>
+<rect x="44" y="386" width="956" height="51" rx="7" fill="#102A43"/>
+<text x="522" y="419" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">Перед обучением сверьте хеш восстановленного файла с метаданными.</text>
+</g></svg>

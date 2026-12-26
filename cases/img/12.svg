@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="456" viewBox="0 0 1040 456" role="img" aria-labelledby="heading desc">
+<title id="heading">Части модели и независимые копии</title><desc id="desc">Два узла заняты при пике. Третья независимая реплика принимает трафик отказавшего узла. Части одной модели друг друга не заменяют.</desc>
+<g font-family="Arial, Helvetica, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1040" height="456" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="12" height="456" rx="0" fill="#00695F"/>
+<text x="44" y="40" font-size="18" font-weight="700" text-anchor="start" fill="#00695F">РАСПРЕДЕЛЁННЫЙ ИНФЕРЕНС</text>
+<text x="1000" y="40" font-size="18" font-weight="700" text-anchor="end" fill="#435F76">MLOps   /   12</text>
+<text x="44" y="86" font-size="32" font-weight="700" text-anchor="start" fill="#102A43">Части модели и независимые копии</text>
+<line x1="44" y1="108" x2="1000" y2="108" stroke="#C2D2DE" stroke-width="2"/>
+<text x="44" y="151" font-size="22" font-weight="700" text-anchor="start" fill="#102A43">Одна копия на двух узлах  ·  TP = 8, PP = 2</text>
+<rect x="44" y="166" width="451" height="68" rx="7" fill="#E1EDFF"/>
+<text x="60" y="207" font-size="21" font-weight="700" text-anchor="start" fill="#2057A0">Стадия 1</text>
+<rect x="183" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<rect x="220" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<rect x="257" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<rect x="294" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<rect x="331" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<rect x="368" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<rect x="405" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<rect x="442" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<rect x="549" y="166" width="451" height="68" rx="7" fill="#E1EDFF"/>
+<text x="565" y="207" font-size="21" font-weight="700" text-anchor="start" fill="#2057A0">Стадия 2</text>
+<rect x="688" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<rect x="725" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<rect x="762" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<rect x="799" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<rect x="836" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<rect x="873" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<rect x="910" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<rect x="947" y="184" width="30" height="31" rx="4" fill="#2057A0"/>
+<line x1="500" y1="200" x2="544" y2="200" stroke="#435F76" stroke-width="3"/>
+<line x1="534" y1="193" x2="544" y2="200" stroke="#435F76" stroke-width="3"/>
+<line x1="534" y1="207" x2="544" y2="200" stroke="#435F76" stroke-width="3"/>
+<text x="44" y="274" font-size="22" font-weight="700" text-anchor="start" fill="#102A43">Три копии на отдельных узлах  ·  TP = 8, PP = 1</text>
+<rect x="44" y="289" width="308" height="77" rx="7" fill="#D5F2E9"/>
+<rect x="62" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<rect x="97" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<rect x="132" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<rect x="167" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<rect x="202" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<rect x="237" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<rect x="272" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<rect x="307" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<text x="198" y="350" font-size="19" font-weight="700" text-anchor="middle" fill="#00695F">10 запросов/с</text>
+<rect x="368" y="289" width="308" height="77" rx="7" fill="#FFE3D5"/>
+<rect x="386" y="301" width="28" height="21" rx="3" fill="#B03916"/>
+<rect x="421" y="301" width="28" height="21" rx="3" fill="#B03916"/>
+<rect x="456" y="301" width="28" height="21" rx="3" fill="#B03916"/>
+<rect x="491" y="301" width="28" height="21" rx="3" fill="#B03916"/>
+<rect x="526" y="301" width="28" height="21" rx="3" fill="#B03916"/>
+<rect x="561" y="301" width="28" height="21" rx="3" fill="#B03916"/>
+<rect x="596" y="301" width="28" height="21" rx="3" fill="#B03916"/>
+<rect x="631" y="301" width="28" height="21" rx="3" fill="#B03916"/>
+<text x="522" y="350" font-size="19" font-weight="700" text-anchor="middle" fill="#B03916">Узел недоступен</text>
+<rect x="692" y="289" width="308" height="77" rx="7" fill="#D5F2E9"/>
+<rect x="710" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<rect x="745" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<rect x="780" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<rect x="815" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<rect x="850" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<rect x="885" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<rect x="920" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<rect x="955" y="301" width="28" height="21" rx="3" fill="#00695F"/>
+<text x="846" y="350" font-size="19" font-weight="700" text-anchor="middle" fill="#00695F">10 запросов/с</text>
+<rect x="44" y="386" width="956" height="51" rx="7" fill="#102A43"/>
+<text x="522" y="419" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">При отказе одного узла в нижней схеме остаются две полные копии.</text>
+</g></svg>
