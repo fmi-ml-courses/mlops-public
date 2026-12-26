@@ -1,0 +1,60 @@
+# auto запускает проверку окружения для чистых шаблонов и строгую проверку решений.
+# Для сдачи одной работы укажите CHECK_LAB=01 … 12 или полное имя папки.
+stages: [validate, check]
+
+variables:
+  CHECK_LAB: "auto"
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+
+default:
+  image: python:3.11-slim
+  before_script:
+    - |
+      deps=requirements.txt
+      if [ -f tools/requirements-check.txt ]; then deps=tools/requirements-check.txt; fi
+      python -m pip install -q -r "$deps"
+
+validate:notebooks:
+  stage: validate
+  rules:
+    - exists: [tools/test_course.py]
+  script:
+    - python tools/validate_notebooks.py
+    - python tools/test_course.py
+
+check:lab:
+  rules:
+    - when: on_success
+  stage: check
+  timeout: 20 minutes
+  script:
+    - |
+      if [ "$CHECK_LAB" = auto ] && [ "$STRICT" != 1 ]; then
+        python tools/check_student_submission.py --lab auto
+      else
+        python tools/check_student_submission.py --lab "$CHECK_LAB" --strict-todo
+      fi
+  artifacts:
+    when: always
+    paths: [labs/*/artifacts/check_report.json]
+    expire_in: 1 week
+
+check:all-labs:
+  stage: check
+  when: manual
+  allow_failure: true
+  script:
+    - python tools/check_student_submission.py --lab all --strict-todo
+  artifacts:
+    when: always
+    paths: [labs/*/artifacts/check_report.json]
+    expire_in: 1 week
+
+check:grading:
+  stage: check
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "merge_request_event"'
+      exists: [tools/test_grading.py]
+  script:
+    - python tools/test_grading.py

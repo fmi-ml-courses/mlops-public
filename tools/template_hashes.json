@@ -1,0 +1,14 @@
+{
+  "lab_01_repo_layout_reproducibility": "7f7016c53fc7e239d8182dfaa2c0e8824385910bca7aed790b730f9410ab26fe",
+  "lab_02_docker_containerization": "332afe70a592368a716e1d0c2bd2502d01b5e70e5a10c03b19d3cae808c5af16",
+  "lab_03_dvc_data_versioning": "88debcc24d7f0666283f2de68f1c97c4625f620601fa6729aa128d1fd03dca3e",
+  "lab_04_experiment_tracking_mlflow": "319567775a350dd630a3270506ecf210a1469eb3e71d514f2e49e25fd484143c",
+  "lab_05_pipeline_registry_quality_gate": "485ab480fb94bd177dab5d46cd0c5cea9a6a66a81b77a0a3af9ce5586508fe29",
+  "lab_06_inference_api_fastapi": "0f7622be6b596aac505ba60b75fe477247b79f7f99d7351308fa6550bd542fb9",
+  "lab_07_testing_ci_quality_gates": "2af204ff5cf6314cd09e354e8cd851f9029464ce73471818d57b988c7b665e76",
+  "lab_08_monitoring_drift_evidently": "e053d7e1ded095f984b04e909a527fa1254bc71c4fac451ade013eed37180099",
+  "lab_09_slurm_jobs_analysis": "ce6fd6f6dd76526ddfe693b948f2099e9a854ce4a4f328aeb3dd80ead08e303a",
+  "lab_10_llm_local_inference": "62368e317717577d1686aa0e18784d0c1890018de7c88b6970741dcb154097bc",
+  "lab_11_llm_serving_benchmarks": "6ba072ef595eafc83cfe53534fd4d292f1fe054138378fa11172b28d0d15f682",
+  "lab_12_distributed_inference_planning": "b05c4749d67f26aec1d443543e7e73e380c7865b46f9b8d198fe6ca778700e12"
+}
